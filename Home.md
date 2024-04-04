@@ -4,10 +4,10 @@ Wiki del proyecto "Vinilos"
 
 ## Secciones
 
-### [Inception]()
+### [Inception](inception)
 
-### [Itaración 1]()
+### [Itaración 1](iteracion-1)
 
-### [Itaración 2]()
+### [Itaración 2](iteracion-2)
 
-### [Itaración 3]()
+### [Itaración 3](iteracion-3)
