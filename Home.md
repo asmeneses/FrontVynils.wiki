@@ -6,8 +6,8 @@ Wiki del proyecto "Vinilos"
 
 ### [Inception](inception)
 
-### [Iteración 1](iteracion-1)
+### [Sprint 1](sprint-1)
 
-### [Iteración 2](iteracion-2)
+### [Sprint 2](sprint-2)
 
-### [Iteración 3](iteracion-3)
+### [Sprint 3](sprint-3)
