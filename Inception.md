@@ -10,3 +10,13 @@
 | [HU06]() | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | |
 | [HU07]() | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | |
 | [HU10]() | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | |
+
+## Planning Poker
+
+## Backlog
+
+## Sprint 1
+
+## Sprint 2
+
+## Sprint 3
