@@ -32,7 +32,7 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 * Done
 
 **Contrato del Equipo:**
-Se redactó un contrato del equipo que incluye integrantes, las reglas de trabajo, responsabilidades y expectativas.
-El contrato se adjuntó a la wiki del repositorio como soporte.
+* Se redactó un contrato del equipo que incluye integrantes, acuerdos pactados y la metodología de trabajo.
+* El contrato se adjuntó a la wiki del repositorio como soporte.
 
 ### Reunión Semana 2
