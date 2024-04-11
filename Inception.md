@@ -70,3 +70,6 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 **Selección de Historias de Usuario por sprint:**
 * Se seleccionaron las hostorias de usuario para cada sprint y se actualizó el Backlog, Tablero y Roadmap(Milestone).
 * Se asignaron los responsables para el desarrollo de cada una de las historias de usuario del sprint 1.
+
+**Diseño de UX/UI:**
+* Se definieron los colores base y el estilo del diseño (plano minimalista) de la aplicación vinilos.
