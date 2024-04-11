@@ -73,3 +73,8 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 
 **Diseño de UX/UI:**
 * Se definieron los colores base y el estilo del diseño (plano minimalista) de la aplicación vinilos.
+* Se definen los encargados del diseño de cada vista para las historias de usuario:
+    - Andersen Castañeda HU01 y HU07
+    - Andres Rivera HU08 y HU03
+    - Alex Meneses HU02 y HU04
+    - Eduardo B. Castro HU05 y HU06
