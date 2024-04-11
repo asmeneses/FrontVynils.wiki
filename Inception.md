@@ -23,3 +23,46 @@
 
 ## Milestones
 [Enlace al Roadmap](https://github.com/users/asmeneses/projects/4/views/1?layout=roadmap&visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C88717143%5D&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=88717143)
+
+
+## Reunión Semana 1
+### Asistentes:
+
+* Alex Meneses
+* Andersen Castañeda
+* Andrés Rivera
+* Eduardo Castro
+
+### Temas Tratados:
+
+**Selección de Historias de Usuario (HU):**
+* Se discutieron y seleccionaron 8 HU para el desarrollo del proyecto. Estas historias se encuentran en la wiki en la sección de inception.
+
+**Creación del Repositorio de Trabajo:**
+* Se creó un repositorio en GitHub para el proyecto.
+* Se configuró la wiki dentro del repositorio, añadiendo las secciones requeridas para documentación y colaboración.
+
+**Tablero del Proyecto:**
+Se estableció un tablero de proyecto dentro del mismo repositorio con las siguientes columnas:
+* ToDo
+* Diseño
+* Implementación
+* Integración
+* Pruebas
+* Done
+
+**Contrato del Equipo:**
+* Se redactó un contrato del equipo que incluye integrantes, acuerdos pactados y la metodología de trabajo.
+* El contrato se adjuntó a la wiki del repositorio como soporte.
+
+### Reunión Semana 2
+### Asistentes:
+
+* Alex Meneses
+* Andersen Castañeda
+* Andrés Rivera
+* Eduardo Castro
+
+### Temas Tratados:
+**Sesión de Planning Poker:**
+* Se debatiéron y asignaron los puntos de usuario para las diferentes historias de usuario, teniendo como base la HU01.
