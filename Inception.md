@@ -5,13 +5,13 @@
 
 | Id   | Nombre                         | Resumen | Puntaje | Detalla | Revisa detalle |
 |------|--------------------------------|---------|---------|---------|----------------|
-| [HU01]() | Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 5 | | |
+| [HU01]() | Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 5 | Andersen Castañeda | Alex Meneses |
 | [HU02]() | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 5 | | |
 | [HU03]() | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 3 | | |
 | [HU04]() | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | 5 | | |
 | [HU05]() | Consultar listado de coleccionistas | Como usuario viisitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | 5 | | |
 | [HU06]() | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 5 | | |
-| [HU07]() | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | 5 | | |
+| [HU07]() | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | 5 | Andres Rivera | Eduardo Benito Castro |
 | [HU10]() | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | 5 | | |
 
 ## Planning Poker
@@ -55,7 +55,7 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 * Se redactó un contrato del equipo que incluye integrantes, acuerdos pactados y la metodología de trabajo.
 * El contrato se adjuntó a la wiki del repositorio como soporte.
 
-### Reunión Semana 2
+## Reunión Semana 2
 ### Asistentes:
 
 * Alex Meneses
@@ -66,3 +66,7 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 ### Temas Tratados:
 **Sesión de Planning Poker:**
 * Se debatiéron y asignaron los puntos de usuario para las diferentes historias de usuario, teniendo como base la HU01.
+
+**Selección de Historias de Usuario por sprint:**
+* Se seleccionaron las hostorias de usuario para cada sprint y se actualizó el Backlog, Tablero y Roadmap(Milestone).
+* Se asignaron los responsables para el desarrollo de cada una de las historias de usuario del sprint 1.
