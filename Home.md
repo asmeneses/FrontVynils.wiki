@@ -1,4 +1,6 @@
-# Integrantes Grupo16
+# Proyecto Vinilos
+
+## Integrantes Grupo16
 
 | Nombre | Correo |
 |--------|--------|
