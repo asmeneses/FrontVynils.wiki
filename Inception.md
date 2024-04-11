@@ -16,6 +16,7 @@
 ## Planning Poker
 
 ## Backlog
+[Tablero de Priorización de Historias de Usuario](https://github.com/users/asmeneses/projects/4/views/1)
 
 ## Sprint 1
 
