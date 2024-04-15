@@ -24,6 +24,8 @@
 ## Milestones
 [Enlace al Roadmap](https://github.com/users/asmeneses/projects/4/views/1?layout=roadmap&visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C88717143%5D&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=88717143)
 
+## Diseño
+[Enlace al figma](https://www.figma.com/file/MThg7YDEkXnBfyJ76SKOmb/Untitled?node-id=0%3A1&mode=dev)
 
 ## Reunión Semana 1
 ### Asistentes:
