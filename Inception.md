@@ -93,3 +93,10 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
 * Pedir ayuda al equipo en caso de estar estancado con algún problema en el desarrollo de sus tareas para buscar y dar solución a posibles problemas o dudas
 
 ### [Enlace al MIRO](https://miro.com/app/board/uXjVKRIb8tk=/?share_link_id=599904368895)
+
+### Lecciones aprendidas​
+* Durante el Inception, el equipo pudo darse cuenta de que algunas tareas tomaron más tiempo del esperado. Esto es de gran ayuda para el equipo y ayuda en el ajuste de  sus futuras estimaciones y a mejorar su capacidad para planificar futuros sprints con mayor precisión.​
+
+* El equipo pudo experimentar con diferentes formas de comunicación y colaboración durante este sprint de Inception. Aprendieron que la comunicación frecuente y clara era crucial para mantener a todos en el mismo camino y garantizar que todos estuvieran al tanto del progreso y los posibles obstáculos.​
+
+* Durante el sprint de Inception, el equipo aprendió la importancia de priorizar tareas de manera efectiva. Se dieron cuenta de que algunas tareas eran más críticas que otras para alcanzar los objetivos del sprint, y que era importante centrarse en esas tareas primero.​
