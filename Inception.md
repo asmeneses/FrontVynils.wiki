@@ -80,3 +80,16 @@ Se estableció un tablero de proyecto dentro del mismo repositorio con las sigui
     - Andres Rivera HU08 y HU03
     - Alex Meneses HU02 y HU04
     - Eduardo B. Castro HU05 y HU06
+
+## Retrospectiva Inception (Sprint 0)
+### Metodología StarFish
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/63c29094-3ac5-402c-9767-7c4fd7dea974)
+### Compromisos
+* Mostrar los avances durante cada iteración o sprint
+* Parar desarrollo de cada sprint con anticipación
+
+### Acciones de mejora
+* Definir actividades y tiempos al inicio de la semana
+* Pedir ayuda al equipo en caso de estar estancado con algún problema en el desarrollo de sus tareas para buscar y dar solución a posibles problemas o dudas
+
+### [Enlace al MIRO](https://miro.com/app/board/uXjVKRIb8tk=/?share_link_id=599904368895)
