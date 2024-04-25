@@ -1,3 +1,7 @@
+## Arquitectura de la aplicación
+
+## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_menesess_uniandes_edu_co/EXcnOxiJ6hpLpOFpXd-KhdMBPgYWZvV6Q6CS5oDlLeAjCA?e=KEgqP7)
+
 ## Reunión Semana 3
 ### Asistentes:
 
