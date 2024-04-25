@@ -4,6 +4,12 @@
 * Diseño de arquitectura de acuerdo con la planeación del equipo.
 * Incluir Diagramas de clases, paquetes y componentes para las HU definidas.
 
+### Vista de Clases
+
+### Vista de Paquetes
+
+### Vista de Componentes
+
 ## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_menesess_uniandes_edu_co/EXcnOxiJ6hpLpOFpXd-KhdMBPgYWZvV6Q6CS5oDlLeAjCA?e=KEgqP7)
 
 ## Reunión Semana 3
