@@ -1,7 +1,7 @@
 ## Arquitectura de la aplicación
 ### Objetivos de la Arquitectura:
 
-**Diseño de arquitectura de acuerdo con la planeación del equipo**
+* Diseño de arquitectura de acuerdo con la planeación del equipo.
 * Incluir Diagramas de clases, paquetes y componentes para las HU definidas.
 
 ## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_menesess_uniandes_edu_co/EXcnOxiJ6hpLpOFpXd-KhdMBPgYWZvV6Q6CS5oDlLeAjCA?e=KEgqP7)
