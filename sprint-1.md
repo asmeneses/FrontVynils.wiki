@@ -30,3 +30,22 @@
 
 **Tablero del Proyecto:**
 * Se corrigieron y agregaron los milestones asociados a cada una de las tareas de las HU.
+
+## Reunión Semana 4
+### Asistentes:
+
+* Alex Meneses
+* Andersen Castañeda
+* Andrés Rivera
+* Eduardo Castro
+
+### Temas Tratados:
+
+**Implementación de las HU del primer Sprint:**
+* En base a las tareas para la implementación de las 2 HU del primer sprint se iniciar con la implementación en base a las responsabilidades acordadas.
+
+**Planificar y distribuir actividades**
+* Se realiza la distribución de actividades entre los integrantes del grupo teniendo en cuenta los requerimientos de la entrega, se tiene en cuenta tanto la implementación de las HU, como la realización de la estrategia de pruebas y el diseño de la arquitectura de la aplicación.
+
+**Tablero del Proyecto:**
+* Se corrigen las tareas asignadas para cada una de las HU del primer Sprint y se completan las demás tareas pendientes en la wiki.
