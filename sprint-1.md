@@ -10,7 +10,11 @@
 
 ### Vista de Paquetes
 
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/fae59a7b-885f-49bb-9194-05d6b527e880)
+
 ### Vista de Componentes
+
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/df383493-1f80-4319-8d24-009a08d9be65)
 
 ## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_menesess_uniandes_edu_co/EXcnOxiJ6hpLpOFpXd-KhdMBPgYWZvV6Q6CS5oDlLeAjCA?e=KEgqP7)
 
