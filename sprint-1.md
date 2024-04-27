@@ -6,6 +6,8 @@
 
 ### Vista de Clases
 
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/4e66fe15-0321-4dd9-8c39-4a91b6ddbee2)
+
 ### Vista de Paquetes
 
 ### Vista de Componentes
