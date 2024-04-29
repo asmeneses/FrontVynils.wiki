@@ -16,7 +16,7 @@
 
 ![image](https://github.com/asmeneses/FrontVynils/assets/98101876/df383493-1f80-4319-8d24-009a08d9be65)
 
-## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_menesess_uniandes_edu_co/EXcnOxiJ6hpLpOFpXd-KhdMBPgYWZvV6Q6CS5oDlLeAjCA?e=KEgqP7)
+## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_menesess_uniandes_edu_co/Ea5vukmyQp1Noha35UdWJNABT6D73G9rQe3_3NW6k2nPow?e=33NMDl)
 
 ## Reunión Semana 3
 ### Asistentes:
