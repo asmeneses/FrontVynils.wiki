@@ -58,3 +58,5 @@
 
 ## Pruebas
 [Pruebas Manuales](https://drive.google.com/file/d/12yWd92kKZdXkeG6jq3Sz0q-bl7t-lKOD/view?usp=drive_link)
+
+[e2e](https://github.com/asmeneses/FrontVynils/blob/main/app/src/androidTest/java/com/example/frontvynils/ListAlbumsTest.kt)
