@@ -55,3 +55,6 @@
 
 **Tablero del Proyecto:**
 * Se corrigen las tareas asignadas para cada una de las HU del primer Sprint y se completan las demás tareas pendientes en la wiki.
+
+## Pruebas
+[Pruebas Manuales](https://drive.google.com/file/d/12yWd92kKZdXkeG6jq3Sz0q-bl7t-lKOD/view?usp=drive_link)
