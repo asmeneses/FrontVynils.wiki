@@ -60,3 +60,20 @@
 [Pruebas Manuales](https://drive.google.com/file/d/12yWd92kKZdXkeG6jq3Sz0q-bl7t-lKOD/view?usp=drive_link)
 
 [e2e](https://github.com/asmeneses/FrontVynils/blob/main/app/src/androidTest/java/com/example/frontvynils/ListAlbumsTest.kt)
+
+## Retrospectiva Inception (Sprint 0)
+### Metodología StarFish
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/a7116ab2-d4c2-448d-820d-150c9cc45ed0)
+### Compromisos
+* Mostrar los avances durante las reuniones de trabajo y exponer los problemas presentados.
+* Fijar un tiempo limite del desarrollo antes de cada entrega para poder tener un lapso de tiempo para solucionar bugs o problemas que se presenten entre todo el equipo.
+
+### Acciones de mejora
+* Pedir ayuda al equipo en caso de estar estancado con algún problema en el desarrollo de sus tareas para buscar y dar solución a posibles problemas o dudas.
+* Definir actividades y tiempos al inicio de la semana, designando actividades entre los integrantes y comprometerse a dedicar un tiempo acorde al proyecto.
+
+### [Enlace al MIRO](https://miro.com/app/board/uXjVKL259TE=/?share_link_id=505824257681)
+
+### Lecciones aprendidas​
+* En el transcurso de la primera iteración, el equipo identificó que ciertas tareas consumieron más tiempo del previsto. Esto resulta de gran utilidad, permitiendo ajustar futuras estimaciones y mejorar la capacidad de planificación y distribución de tareas entre los integrantes del equipo en cada uno de los sprints con mayor precisión.​
+* Durante el sprint 1, el equipo exploró diversas modalidades de comunicación y colaboración. Este proceso experimental reveló la importancia crucial de una comunicación frecuente y transparente para mantener a todos alineados y al tanto del progreso y los posibles desafíos.​
