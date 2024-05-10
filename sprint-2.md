@@ -15,3 +15,23 @@
 
 **Tablero del Proyecto:**
 * Se van reorganizando la asignación de las tareas y moviendo los estados de cada tarea en base a como se vaya avanzando con su implementación.
+
+
+## Reunión Semana 6
+### Asistentes:
+
+* Alex Meneses
+* Andersen Castañeda
+* Andrés Rivera
+* Benito Castro
+
+### Temas Tratados:
+
+**Implementación de las HU del segundo Sprint:**
+* En base a las tareas para la implementación de las 3 HU del segundo sprint y la que quedo pendiente del primer sprint se continua con la implementación de las mismas en base a las responsabilidades acordadas y se hace revisión de avances y dudas en el equipo.
+
+**Planificar actividades**
+* Se revisa los avances del equipo y se reasignan actividades en base a la carga que tiene cada integrante y a como se va avanzando en el desarrollo del presente sprint.
+
+**Tablero del Proyecto:**
+* Se van moviendo los estados de cada tarea en base a como se vaya avanzando con su implementación y se va modificando acorde a las tareas nuevas que se vayan presentando.
