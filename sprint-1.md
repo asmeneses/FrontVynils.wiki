@@ -77,3 +77,22 @@
 ### Lecciones aprendidas​
 * En el transcurso de la primera iteración, el equipo identificó que ciertas tareas consumieron más tiempo del previsto. Esto resulta de gran utilidad, permitiendo ajustar futuras estimaciones y mejorar la capacidad de planificación y distribución de tareas entre los integrantes del equipo en cada uno de los sprints con mayor precisión.​
 * Durante el sprint 1, el equipo exploró diversas modalidades de comunicación y colaboración. Este proceso experimental reveló la importancia crucial de una comunicación frecuente y transparente para mantener a todos alineados y al tanto del progreso y los posibles desafíos.​
+
+## Grafica de velocidad del equipo
+|   Fechas   | Puntos de HU Planeados | Puntos de HU realizados |
+|:----------:|:----------------------:|:-----------------------:|
+| 15/04/2024 | 10                     | 10                      |
+| 16/04/2024 | 10                     | 10                      |
+| 17/04/2024 | 9                      | 10                      |
+| 18/04/2024 | 8                      | 10                      |
+| 19/04/2024 | 7                      | 9                       |
+| 20/04/2024 | 6                      | 9                       |
+| 21/04/2024 | 5                      | 8                       |
+| 22/04/2024 | 4                      | 8                       |
+| 23/04/2024 | 3                      | 7                       |
+| 24/04/2024 | 2                      | 7                       |
+| 25/04/2024 | 1                      | 6                       |
+| 26/04/2024 | 1                      | 5                       |
+| 27/04/2024 | 0                      | 4                       |
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/04977073-35fa-44c8-91d1-2f13d091cc1e)
