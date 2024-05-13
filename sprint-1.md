@@ -6,7 +6,7 @@
 
 ### Vista de Clases
 
-![image](https://github.com/asmeneses/FrontVynils/assets/98101876/0f0d6ec2-b17a-4140-8154-26f0d6c8a61f)
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/f1c6ce6f-b468-428f-9afb-4be6946b0159)
 
 ### Vista de Paquetes
 
@@ -14,7 +14,7 @@
 
 ### Vista de Componentes
 
-![image](https://github.com/asmeneses/FrontVynils/assets/98101876/df383493-1f80-4319-8d24-009a08d9be65)
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/a8df975d-bf1b-4d6c-be8c-f45a8c6ed5ba)
 
 ## [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_menesess_uniandes_edu_co/Ea5vukmyQp1Noha35UdWJNABT6D73G9rQe3_3NW6k2nPow?e=33NMDl)
 
