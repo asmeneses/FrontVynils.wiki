@@ -67,7 +67,7 @@
 * accion 1
 * accion 2
 
-### [Enlace al MIRO](https://miro.com/app/board/uXjVKL259TE=/?share_link_id=505824257681)
+### [Enlace al MIRO](https://miro.com/app/board/uXjVKFqRgD0=/?share_link_id=854197083653)
 
 ### Lecciones aprendidas​
 * leccion 1
