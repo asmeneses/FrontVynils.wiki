@@ -58,14 +58,17 @@
 
 ## Retrospectiva Sprint 2
 ### Metodología StarFish
-![image](https://github.com/asmeneses/FrontVynils/assets/142367201/a7116ab2-d4c2-448d-820d-150c9cc45ed0)
-### Compromisos
-* compromiso 1
-* compromiso 2
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/6a57daee-8f34-4ca2-8227-4e5bddcdd2f6)
 
-### Acciones de mejora
-* accion 1
-* accion 2
+### Compromisos:
+
+* Presentar los avances durante las reuniones de trabajo y comunicar los problemas que surjan.
+* Establecer un límite de tiempo para el desarrollo antes de cada entrega, con el fin de disponer de un período para resolver errores o problemas en colaboración con el equipo.
+
+### Acciones de mejora:
+
+* Solicitar ayuda al equipo cuando se esté atascado con algún problema en el desarrollo de las tareas, con el objetivo de encontrar soluciones y resolver dudas, no dejar para resolver el fin de semana.
+* Definir actividades y plazos al inicio de cada semana, asignando tareas entre los miembros del equipo y comprometiéndose a dedicar el tiempo necesario para el proyecto.
 
 ### [Enlace al MIRO](https://miro.com/app/board/uXjVKFqRgD0=/?share_link_id=854197083653)
 
