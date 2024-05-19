@@ -71,7 +71,3 @@
 * Definir actividades y plazos al inicio de cada semana, asignando tareas entre los miembros del equipo y comprometiéndose a dedicar el tiempo necesario para el proyecto.
 
 ### [Enlace al MIRO](https://miro.com/app/board/uXjVKFqRgD0=/?share_link_id=854197083653)
-
-### Lecciones aprendidas​
-* leccion 1
-* leccion 2
