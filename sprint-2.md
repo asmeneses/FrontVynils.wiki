@@ -55,3 +55,20 @@
 
 **Tablero del Proyecto:**
 * Se ajusta el tablero con los cambios y se van moviendo los estados de cada tarea en base a como se vaya avanzando con su implementación y se va modificando acorde a las tareas nuevas que se vayan presentando.
+
+## Retrospectiva Sprint 2
+### Metodología StarFish
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/a7116ab2-d4c2-448d-820d-150c9cc45ed0)
+### Compromisos
+* compromiso 1
+* compromiso 2
+
+### Acciones de mejora
+* accion 1
+* accion 2
+
+### [Enlace al MIRO](https://miro.com/app/board/uXjVKL259TE=/?share_link_id=505824257681)
+
+### Lecciones aprendidas​
+* leccion 1
+* leccion 2
