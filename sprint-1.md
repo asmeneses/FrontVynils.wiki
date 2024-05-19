@@ -61,7 +61,7 @@
 
 [e2e](https://github.com/asmeneses/FrontVynils/blob/main/app/src/androidTest/java/com/example/frontvynils/ListAlbumsTest.kt)
 
-## Retrospectiva Inception (Sprint 0)
+## Retrospectiva Sprint 1
 ### Metodología StarFish
 ![image](https://github.com/asmeneses/FrontVynils/assets/142367201/a7116ab2-d4c2-448d-820d-150c9cc45ed0)
 ### Compromisos
