@@ -7,7 +7,6 @@
 | Andersen Castañeda Cardenas | [ad.castaneda2@uniandes.edu.co](mailto:ad.castaneda2@uniandes.edu.co) |
 | Alex Santiago Meneses Sanchez  | [a.menesess@uniandes.edu.co](mailto:a.menesess@uniandes.edu.co) |
 | Andres Rivera | [ja.riverar12@uniandes.edu.co](mailto:ja.riverar12@uniandes.edu.co) |
-| Eduardo Benito Castro | [e.benito@uniandes.edu.co](mailto:e.benito@uniandes.edu.co) |
 
 
 ## Secciones
