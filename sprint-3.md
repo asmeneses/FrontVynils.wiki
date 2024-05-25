@@ -80,3 +80,48 @@ Esta optimización ha permitido una mejora notable en el desempeño de la aplica
 
 ### Conclusión
 El uso de singleton caching para los ViewModel en Android Compose es una estrategia eficaz para mejorar el rendimiento de las aplicaciones, especialmente en términos de manejo de memoria y fluidez en la interfaz de usuario. Esta técnica debe considerarse en cualquier proyecto que requiera un alto rendimiento y una experiencia de usuario optimizada.
+
+
+***
+
+
+## Diseño de la Aplicación
+###Optimización del Repository mediante Interface Segregation e Inyección de Dependencias
+En este proyecto, se optimizó la capa de Repository implementando una estrategia de **Interface Segregation** junto con **Inyección de Dependencias**. Esta combinación de técnicas no solo mejora la arquitectura del código, sino que también facilita enormemente el proceso de pruebas unitarias y de integración.
+
+### Descripción
+Interface Segregation y Inyección de Dependencias son principios de diseño que ayudan a crear sistemas más mantenibles y testables.
+
+### Implementación
+La implementación de estas técnicas se llevó a cabo de la siguiente manera:
+
+1. **Creación de Interfaces Específicas**: Se definieron interfaces para las diferentes operaciones del Repository. Por ejemplo, una interfaz para operaciones de lectura y otra para operaciones de escritura.
+
+<img width="410" alt="Captura de pantalla 2024-05-24 a la(s) 10 39 43 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/6cb57147-a4b7-4565-8c50-7c38bd5f6b72">
+<img width="527" alt="Captura de pantalla 2024-05-24 a la(s) 10 40 07 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/10466f1c-a3ab-43dd-8437-7b55b2fcaf2d">
+
+>
+2. **Inyección de Dependencias**: Se utilizó el sistema tradicional de pasar las dependencias en el constructor para gestionar las instancias de los Repository. Esto permite que los componentes que dependen de un Repository reciban una implementación adecuada sin conocer los detalles de su creación.
+
+<img width="505" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 10 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/ba05895f-a8ce-43dd-b02f-e572ed868d68">
+<img width="536" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 25 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/3aee2003-ff2a-42d4-8a15-d03921e5f91c">
+
+>
+3. **Facilitación de Pruebas**: La combinación de estas técnicas hace que las pruebas sean más fáciles y eficientes. Al definir interfaces específicas, es posible crear mocks o stubs que implementen estas interfaces. Durante las pruebas, se pueden inyectar estos mocks en lugar de las implementaciones reales, permitiendo que los tests utilicen datos simulados en lugar de datos del backend.
+
+### Beneficios
+1. **Mejor Mantenibilidad**: Las interfaces pequeñas y específicas hacen que el código sea más fácil de entender y mantener.
+
+2. **Alta Testabilidad** : La inyección de dependencias y la capacidad de usar mocks facilitan la creación de pruebas unitarias y de integración.
+
+3. **Desacoplamiento**: Los componentes están menos acoplados entre sí, lo que mejora la modularidad y la flexibilidad del sistema.
+
+4. **Eficiencia en el Desarrollo**: Al poder probar componentes individuales de manera aislada, se reduce el tiempo de desarrollo y se incrementa la calidad del código.
+
+### Conclusión
+La implementación de Interface Segregation e Inyección de Dependencias en la capa de Repository no solo mejora la estructura y mantenibilidad del código, sino que también facilita enormemente el proceso de pruebas. Estas técnicas son esenciales para desarrollar aplicaciones escalables, testables y fáciles de mantener.
+
+## Pruebas
+Se realizaron pruebas e end to end con el fin de revisar la integración de todos los componentes de la aplicación
+
+https://github.com/asmeneses/FrontVynils/assets/142438341/c739aa07-ff26-46ab-9e71-c32d73183cfa
