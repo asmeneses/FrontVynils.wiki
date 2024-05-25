@@ -131,24 +131,18 @@ Para el análisis de accesibilidad de la aplicación, se inicio la inspección d
 
 <img src="https://github.com/asmeneses/FrontVynils/assets/142367201/d4f86af6-6da4-444c-ac81-15a0ac1ca9da" alt="Code inspector" width="700" />
 
-Por otro lado en el análisis obtenido con _Accessibility Scanner_ ejecutado desde un dispositivo Android nos arrojo algunas pocas mejoras visuales de contraste como la siguiente:
+Por otro lado en el análisis obtenido con _Accessibility Scanner_ ejecutado desde un dispositivo Android nos arrojo algunas pocas mejoras visuales de contraste como la siguiente (primera imagen), donde la relación de contraste entre el color del botón y la letra dentro de este no era la más apropiada, por lo que se realizo la mejora sugerida y se corrigió el contraste haciendo el color del botón un poco mas oscuro sin llegar a afectar el contraste con el fondo de la aplicación, y al ejecutar nuevamente el análisis de accesibilidad, observamos que esta sugerencia desaparece (segunda imagen).
 
-<img src="https://github.com/asmeneses/FrontVynils/assets/142367201/2b986a13-90d9-4de9-9611-31785d24b2f0" alt="Contrast1" width="350" />
-
-donde la relación de contraste entre el color del botón y la letra dentro de este no era la más apropiada, por lo que se realizo la mejora sugerida y se corrigió el contraste haciendo el color del botón un poco mas oscuro sin llegar a afectar el contraste con el fondo de la aplicación, y al ejecutar nuevamente el análisis de accesibilidad, observamos que esta sugerencia desaparece:
-
-<img src="https://github.com/asmeneses/FrontVynils/assets/142367201/b7b54277-7867-489e-891f-c5b3ee6732c5" alt="Contrast" width="350" />
+<img src="https://github.com/asmeneses/FrontVynils/assets/142367201/2b986a13-90d9-4de9-9611-31785d24b2f0" alt="Contrast1" width="335" />
+<img src="https://github.com/asmeneses/FrontVynils/assets/142367201/b7b54277-7867-489e-891f-c5b3ee6732c5" alt="Contrast" width="365" />
 
 Se obtuvieron sugerencias como la siguiente imagen con los botones en cuanto al tamaño del elemento clickeable, lo cual parece un poco extraño ya que la totalidad del botón es funcional y clickeable como se puede evidenciar en pruebas realizadas por lo que se omitió este tipo de advertencias.
 
 <img src="https://github.com/asmeneses/FrontVynils/assets/142367201/4aff582f-660d-4ce1-b3b0-ec879a62dd84" alt="Button" width="350" />
 
-Se corrigieron otros posibles problemas de accesibilidad de contraste que no aparecieron en la aplicación utilizada como el contraste de la letra en la vista de detalle de artista o de coleccionista, donde se evidencia que el color de la letra presenta problemas de contraste como se evidencia:
+Se corrigieron otros posibles problemas de accesibilidad de contraste que no aparecieron en la aplicación utilizada como el contraste de la letra en la vista de detalle de artista o de coleccionista, donde se evidencia que el color de la letra presenta problemas de contraste como se evidencia en la primera imagen, en la versión corregida (segunda imagen), el contraste de la letra con el fondo de la aplicación mejora significativamente evitando problemas de accesibilidad de contraste.
 
 <img src="https://github.com/asmeneses/FrontVynils/assets/142367201/b5dbb125-08e0-4a7a-826e-72203ab20bf6" alt="Contrast3" width="350" />
-
-En la versión corregida el contraste de la letra con el fondo de la aplicación mejora evitando problemas de accesibilidad de contraste.
-
 <img src="https://github.com/asmeneses/FrontVynils/assets/142367201/760809c5-435a-4236-b116-06c90ebe14cb" alt="Contrast4" width="350" />
 
 
