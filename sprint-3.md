@@ -171,3 +171,13 @@ Finalmente en comparación a la prueba de accesibilidad realizada la primera vez
 | 25/05/2024 | 0                      | 0                       |
 
 ![image](https://github.com/asmeneses/FrontVynils/assets/142367201/b38f20c9-f8b0-44ac-b035-db30959e53bd)
+
+### Conclusiones
+
+El análisis de la velocidad del equipo sugiere que:
+
+* Planeación Efectiva: En general, la planificación fue bastante buena, con la mayoría de los días cumpliendo o superando los puntos planeados.
+* Rendimiento del Equipo: El equipo mostró un rendimiento sólido al inicio y mantuvo una consistencia notable en la entrega de puntos de HU, lo que refleja una buena coordinación y manejo del trabajo.
+* Ajustes y Adaptaciones: La disminución gradual de puntos planeados indica una capacidad de adaptación del equipo, ajustando las expectativas conforme avanzaba el sprint.
+
+Finalmente se logro dar cierre al sprint de manera satisfactoria, el equipo logro coordinar sus tareas de mejor manera que en los Sprint anteriores, así como organizarse para completar la implementación de las HU propuestas en el tiempo estipulado del Sprint.
