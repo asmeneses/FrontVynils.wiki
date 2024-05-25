@@ -67,7 +67,7 @@ La implementación de esta técnica se realizó siguiendo estos pasos:
 <img width="448" alt="Captura de pantalla 2024-05-24 a la(s) 10 13 27 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2b2962d9-650f-44c8-8f17-d85577ed0461">
 <img width="634" alt="Captura de pantalla 2024-05-24 a la(s) 10 11 30 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2d53877f-b5dd-40d9-833f-d3d1a1782dd6">
 
-### Resultados
+### Resultados (Perfilamiento y análisis desempeño)
 Esta optimización ha permitido una mejora notable en el desempeño de la aplicación, proporcionando una experiencia de usuario más fluida y reduciendo el consumo de recursos del sistema. La técnica de singleton caching para los ViewModel se ha convertido en un componente esencial para garantizar la escalabilidad y eficiencia de la aplicación.
 
 1. Bajo consumo de CPU
