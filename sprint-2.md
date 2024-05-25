@@ -71,3 +71,7 @@
 * Definir actividades y plazos al inicio de cada semana, asignando tareas entre los miembros del equipo y comprometiéndose a dedicar el tiempo necesario para el proyecto.
 
 ### [Enlace al MIRO](https://miro.com/app/board/uXjVKFqRgD0=/?share_link_id=854197083653)
+
+### Reflexión de la estimación
+* En el transcurso de la segunda iteración, el equipo tuvo problemas de comunicación ya que las historias de usuario terminaron siendo desarrolladas por dos integrantes, lo cuál dificulto de gran  manera abordar la totalidad de los puntos a realizar, tanto de micro optimizaciones como de las demás tareas faltantes, en conclusión aprendimos que debemos llevar un seguimiento mas estricto de las tareas distribuidas para poder manejar contratiempos o al menos evitar que nos afecten en gran magnitud, como llego a suceder.​
+* Durante el sprint 2, se llevaron a cabo 4 HU pero una de estas no se termino completamente por lo mencionado anteriormente. Este proceso experimental reveló la importancia crucial de una comunicación frecuente y transparente para mantener a todos alineados y al tanto del progreso y los posibles desafíos que se presentan.​
