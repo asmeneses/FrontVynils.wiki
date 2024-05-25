@@ -122,3 +122,54 @@ La implementación de Interface Segregation e Inyección de Dependencias en la c
 Se realizaron pruebas e end to end con el fin de revisar la integración de todos los componentes de la aplicación
 
 https://github.com/asmeneses/FrontVynils/assets/142438341/c739aa07-ff26-46ab-9e71-c32d73183cfa
+
+## Análisis de Accesibilidad
+
+Para el análisis de accesibilidad de la aplicación, se inicio la inspección del código desde el "Code inspector" de Android Studio donde se evidencia que la sección de "Android Lint" no muestra errores, precauciones o sugerencias por aplicar al proyecto como se evidencia a continuación:
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/d4f86af6-6da4-444c-ac81-15a0ac1ca9da)
+
+Por otro lado en el análisis obtenido con _Accessibility Scanner_ ejecutado desde un dispositivo Android nos arrojo algunas pocas mejoras visuales de contraste como la siguiente:
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/2b986a13-90d9-4de9-9611-31785d24b2f0)
+
+donde la relación de contraste entre el color del botón y la letra dentro de este no era la más apropiada, por lo que se realizo la mejora sugerida y se corrigió el contraste haciendo el color del botón un poco mas oscuro sin llegar a afectar el contraste con el fondo de la aplicación, y al ejecutar nuevamente el análisis de accesibilidad, observamos que esta sugerencia desaparece:
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/b7b54277-7867-489e-891f-c5b3ee6732c5)
+
+Se obtuvieron sugerencias como la siguiente imagen con los botones en cuanto al tamaño del elemento clickeable, lo cual parece un poco extraño ya que la totalidad del botón es funcional y clickeable como se puede evidenciar en pruebas realizadas por lo que se omitió este tipo de advertencias.
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/4aff582f-660d-4ce1-b3b0-ec879a62dd84)
+
+Se corrigieron otros posibles problemas de accesibilidad de contraste que no aparecieron en la aplicación utilizada como el contraste de la letra en la vista de detalle de artista o de coleccionista, donde se evidencia que el color de la letra presenta problemas de contraste como se evidencia:
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/b5dbb125-08e0-4a7a-826e-72203ab20bf6)
+
+En la versión corregida el contraste de la letra con el fondo de la aplicación mejora evitando problemas de accesibilidad de contraste.
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/760809c5-435a-4236-b116-06c90ebe14cb)
+
+
+Finalmente en contraste a la prueba de accesibilidad realizada la primera vez, se lograron corregir o mejorar 21 sugerencias de accesibilidad como se observa en el historial de resultados de la aplicación, mejorando así en un 84% la accesibilidad de la aplicación.
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/e8e198e5-889d-4686-b35a-ebb1d9944fdc)
+
+
+## Grafica de velocidad del equipo
+
+|   Fechas   | Puntos de HU Planeados | Puntos de HU realizados |
+|:----------:|:----------------------:|:-----------------------:|
+| 13/05/2024 | 8                      | 8                       |
+| 14/05/2024 | 8                      | 8                       |
+| 15/05/2024 | 7                      | 8                       |
+| 16/05/2024 | 7                      | 7                       |
+| 17/05/2024 | 6                      | 7                       |
+| 18/05/2024 | 5                      | 6                       |
+| 19/05/2024 | 5                      | 5                       |
+| 20/05/2024 | 4                      | 4                       |
+| 21/05/2024 | 3                      | 3                       |
+| 22/05/2024 | 2                      | 3                       |
+| 23/05/2024 | 1                      | 1                       |
+| 24/05/2024 | 1                      | 0                       |
+| 25/05/2024 | 0                      | 0                       |
+
+![image](https://github.com/asmeneses/FrontVynils/assets/142367201/b38f20c9-f8b0-44ac-b035-db30959e53bd)
