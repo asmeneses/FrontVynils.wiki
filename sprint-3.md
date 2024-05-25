@@ -15,6 +15,10 @@
 **Tablero del Proyecto:**
 * Se ajusta el tablero con los cambios y se van moviendo los estados de cada tarea en base a como se vaya avanzando con su implementación y se va modificando acorde a las tareas nuevas que se vayan presentando.
 
+
+***
+
+
 ## Reunión Semana 8
 ### Asistentes:
 
@@ -31,6 +35,9 @@
 
 **Tablero del Proyecto:**
 * Se mueven las tareas faltantes a estados de completado y se cierran en su totalidad.
+
+
+***
 
 
 ## Micro-optimizaciones
