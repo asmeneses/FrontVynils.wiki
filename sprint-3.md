@@ -64,8 +64,7 @@ La implementación de esta técnica se realizó siguiendo estos pasos:
 
 3. **Integración con la Arquitectura de Compose**: La estrategia se integró de manera fluida con la arquitectura de Android Compose, asegurando que las vistas puedan acceder a los ViewModel en cualquier momento sin complicaciones adicionales.
 
-<img width="448" alt="Captura de pantalla 2024-05-24 a la(s) 10 13 27 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2b2962d9-650f-44c8-8f17-d85577ed0461">
-<img width="634" alt="Captura de pantalla 2024-05-24 a la(s) 10 11 30 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2d53877f-b5dd-40d9-833f-d3d1a1782dd6">
+<img width="448" alt="Captura de pantalla 2024-05-24 a la(s) 10 13 27 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2b2962d9-650f-44c8-8f17-d85577ed0461"> <img width="634" alt="Captura de pantalla 2024-05-24 a la(s) 10 11 30 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/2d53877f-b5dd-40d9-833f-d3d1a1782dd6">
 
 ### Resultados (Perfilamiento y análisis desempeño)
 Esta optimización ha permitido una mejora notable en el desempeño de la aplicación, proporcionando una experiencia de usuario más fluida y reduciendo el consumo de recursos del sistema. La técnica de singleton caching para los ViewModel se ha convertido en un componente esencial para garantizar la escalabilidad y eficiencia de la aplicación.
@@ -97,14 +96,12 @@ La implementación de estas técnicas se llevó a cabo de la siguiente manera:
 
 1. **Creación de Interfaces Específicas**: Se definieron interfaces para las diferentes operaciones del Repository. Por ejemplo, una interfaz para operaciones de lectura y otra para operaciones de escritura.
 
-<img width="410" alt="Captura de pantalla 2024-05-24 a la(s) 10 39 43 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/6cb57147-a4b7-4565-8c50-7c38bd5f6b72">
-<img width="527" alt="Captura de pantalla 2024-05-24 a la(s) 10 40 07 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/10466f1c-a3ab-43dd-8437-7b55b2fcaf2d">
+<img width="410" alt="Captura de pantalla 2024-05-24 a la(s) 10 39 43 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/6cb57147-a4b7-4565-8c50-7c38bd5f6b72"> <img width="527" alt="Captura de pantalla 2024-05-24 a la(s) 10 40 07 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/10466f1c-a3ab-43dd-8437-7b55b2fcaf2d">
 
 >
 2. **Inyección de Dependencias**: Se utilizó el sistema tradicional de pasar las dependencias en el constructor para gestionar las instancias de los Repository. Esto permite que los componentes que dependen de un Repository reciban una implementación adecuada sin conocer los detalles de su creación.
 
-<img width="505" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 10 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/ba05895f-a8ce-43dd-b02f-e572ed868d68">
-<img width="536" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 25 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/3aee2003-ff2a-42d4-8a15-d03921e5f91c">
+<img width="505" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 10 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/ba05895f-a8ce-43dd-b02f-e572ed868d68"> <img width="536" alt="Captura de pantalla 2024-05-24 a la(s) 10 42 25 p m" src="https://github.com/asmeneses/FrontVynils/assets/142438341/3aee2003-ff2a-42d4-8a15-d03921e5f91c">
 
 >
 3. **Facilitación de Pruebas**: La combinación de estas técnicas hace que las pruebas sean más fáciles y eficientes. Al definir interfaces específicas, es posible crear mocks o stubs que implementen estas interfaces. Durante las pruebas, se pueden inyectar estos mocks en lugar de las implementaciones reales, permitiendo que los tests utilicen datos simulados en lugar de datos del backend.
