@@ -1,3 +1,23 @@
+## Arquitectura de la aplicación
+### Objetivos de la Arquitectura:
+
+* Diseño de arquitectura de acuerdo con la planeación del equipo.
+* Incluir Diagramas de clases, paquetes y componentes para las HU definidas.
+
+### Vista de Clases
+
+![class-diagram-vynils](https://github.com/asmeneses/FrontVynils/assets/142367201/3dad8165-5d25-4736-ae3d-d80f23b1a825)
+
+### Vista de Paquetes
+
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/fae59a7b-885f-49bb-9194-05d6b527e880)
+
+### Vista de Componentes
+
+![image](https://github.com/asmeneses/FrontVynils/assets/98101876/a8df975d-bf1b-4d6c-be8c-f45a8c6ed5ba)
+
+## [Estrategia de Pruebas Final](https://uniandes-my.sharepoint.com/:b:/g/personal/a_menesess_uniandes_edu_co/Ed3TkMNjU8hNpduLKPJkAnwBT5oMV6ZAvhiZr4k7r288qA?e=ekoVYB)
+
 ## Reunión Semana 7
 ### Asistentes:
 
