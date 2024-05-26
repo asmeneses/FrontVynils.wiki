@@ -105,7 +105,7 @@ El uso de singleton caching para los ViewModel en Android Compose es una estrate
 
 
 ## Diseño de la Aplicación
-###Optimización del Repository mediante Interface Segregation e Inyección de Dependencias
+### Optimización del Repository mediante Interface Segregation e Inyección de Dependencias
 En este proyecto, se optimizó la capa de Repository implementando una estrategia de **Interface Segregation** junto con **Inyección de Dependencias**. Esta combinación de técnicas no solo mejora la arquitectura del código, sino que también facilita enormemente el proceso de pruebas unitarias y de integración.
 
 ### Descripción
